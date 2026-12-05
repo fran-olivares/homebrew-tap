@@ -4,22 +4,22 @@ cask "olivares" do
 
   on_macos do
     on_intel do
-      sha256 "a6be7fe68ff65958981bf6646041c77bf117dd80c72d93ed12629bd7f25f1f15"
+      sha256 "d405a53f6bfdc0294a6a6be635e49592a2c3e052727a07131dbdbf8268262bf4"
       url "https://github.com/olivaresai/olivares/releases/download/#{version}/olivares_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "e0ebc6fe76350a09dd017b76c47f014f335a380243a83ec7e77b3f7e547356e5"
+      sha256 "1d947d42acc8cd9a80c4ef03a3e6f8eeb0cfd9e371a81f50c1e0891a3cf5c964"
       url "https://github.com/olivaresai/olivares/releases/download/#{version}/olivares_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "931242500a67a86aee15ede4e35f496ebe1f94a0cdfb2e784c693fffb10da0e7"
+      sha256 "0567cc7253a3e4e32dabd32774863dff1291bc4f97a4230f929edbd481219076"
       url "https://github.com/olivaresai/olivares/releases/download/#{version}/olivares_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "6315572aa776d8eaaa74e8127c7bae0c0091e9887c2a55498a65cb0d2cf8f380"
+      sha256 "abb2a989d6543ebc550771c330bde174a67ed0255bcebca4dfb688cda67ec37f"
       url "https://github.com/olivaresai/olivares/releases/download/#{version}/olivares_#{version}_linux_arm64.tar.gz"
     end
   end
